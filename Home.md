@@ -1,1 +1,1 @@
-Welcome to the tybl wiki!
+[Tools](https://github.com/tybl/tybl/wiki/Tools)
