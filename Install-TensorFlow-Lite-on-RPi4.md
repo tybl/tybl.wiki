@@ -1,5 +1,7 @@
 Source: https://qengineering.eu/install-tensorflow-2-lite-on-raspberry-pi-4.html
 
+The following installation steps appear to be deprecated after TensorFlow 2.6.
+
 ```
 # the tools needed
 $ sudo apt update
@@ -24,6 +26,9 @@ $ cd ~/tensorflow/tensorflow/lite/tools/make/downloads/flatbuffers
 $ mkdir build
 $ cd build
 $ cmake ..
+```
+Everything up to this point seems to work. However, the following step fails with 2.6.0 and 2.6.1. It looks like flatbuffers are configured with `-Werror` which causes the `flattest` target to fail when an object's memory is written with `memset()`. 
+```
 $ make -j4
 $ sudo make install
 $ sudo ldconfig
