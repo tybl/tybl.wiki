@@ -9,10 +9,9 @@ $ sudo apt install cmake
 # download the latest TensorFlow version (2.6.0)
 $ wget -O tensorflow.zip https://github.com/tensorflow/tensorflow/archive/v2.6.0.zip
 
-# unpack and give the folder a convenient name
+# unpack
 $ unzip tensorflow.zip
-$ mv tensorflow-2.6.0 tensorflow
-$ cd tensorflow
+$ cd tensorflow-2.6.2
 
 # get the dependencies
 $ ./tensorflow/lite/tools/make/download_dependencies.sh
