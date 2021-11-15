@@ -1,1 +1,1 @@
-Install Raspberry Pi OS Lite (32-bit)
+1. Install Raspberry Pi OS Lite (32-bit)
