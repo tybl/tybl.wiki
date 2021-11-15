@@ -3,3 +3,4 @@
    1. Enable network
    1. Change password
    1. Enable SSH
+3. Update software `$ sudo apt update && sudo apt upgrade`
