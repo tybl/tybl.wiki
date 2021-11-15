@@ -2,7 +2,9 @@ Source: https://qengineering.eu/install-tensorflow-2-lite-on-raspberry-pi-4.html
 
 ```
 # the tools needed
-$ sudo apt-get install cmake curl
+$ sudo apt update
+$ sudo apt upgrade
+$ sudo apt install cmake
 
 # download the latest TensorFlow version (2.6.0)
 $ wget -O tensorflow.zip https://github.com/tensorflow/tensorflow/archive/v2.6.0.zip
